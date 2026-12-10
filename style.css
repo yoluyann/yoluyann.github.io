@@ -109,3 +109,10 @@ footer {
   --line: #ffffff;
 }
 
+/* ボタンを押したあとの見出し */
+:root[data-theme="pink"] .hero h1 {
+  background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+  -webkit-background-clip: text; /* 背景を文字の形で切り抜く */
+  background-clip: text;
+  color: transparent;            /* 文字自体を透明にして、下の虹を見せる */
+}

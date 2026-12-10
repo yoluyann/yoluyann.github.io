@@ -29,11 +29,11 @@
    </section>
 
 
-   <!-- リンク集 -->
+  <!-- リンク集 -->
     <section>
       <h2>リンク</h2>
       <ul class="links">
-        <li><a href="https://github.com/">GitHub</a></li>
+        <li><a href="https://github.com/yoluyann">GitHub</a></li>
         <li><a href="https://osu.ppy.sh/users/33623830/">osu!</a></li>
         <li><a href="https://x.com/yoluyann1">twitter(旧X)</a><li>
         <li><a href="https://www.youtube.com/channel/UCT8s8MfJrhEVPDz9rlET9nw">youtube(音ゲー)</a><li>
@@ -46,5 +46,18 @@
     <p>&copy; 2026 yoluyann</p>
   </footer>
 
+  <button id="theme-btn">？？？</button>
+
+  <script>
+  const btn = document.getElementById("theme-btn");
+  btn.addEventListener("click", () => {
+    const html = document.documentElement; // <html> タグのこと
+    if (html.dataset.theme === "pink") {
+      delete html.dataset.theme;          // 元の色に戻す
+    } else {
+      html.dataset.theme = "pink";        // ピンクにする
+    }
+  });
+</script>
 </body>
 </html>

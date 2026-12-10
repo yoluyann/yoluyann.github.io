@@ -99,3 +99,13 @@ footer {
   color: var(--sub);
   font-size: 0.85rem;
 }
+
+/* 切り替え後の色 */
+:root[data-theme="pink"] {
+  --bg: #00ff00;
+  --text: #000000;
+  --sub: #ff0000;
+  --accent: #ffff00;
+  --line: #ffffff;
+}
+

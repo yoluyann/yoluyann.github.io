@@ -111,8 +111,26 @@ footer {
 
 /* ボタンを押したあとの見出し */
 :root[data-theme="pink"] .hero h1 {
-  background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+  background: linear-gradient(90deg, #ff0000, orange, yellow, green, blue, #9900FF);
   -webkit-background-clip: text; /* 背景を文字の形で切り抜く */
   background-clip: text;
   color: transparent;            /* 文字自体を透明にして、下の虹を見せる */
+}
+
+/* 見出しと画像を横に並べる */
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* 画像の大きさ。普段は隠しておく */
+.title-img {
+  height: 5rem;
+  display: none;
+}
+
+/* ボタンを押したあとだけ表示 */
+:root[data-theme="pink"] .title-img {
+  display: block;
 }

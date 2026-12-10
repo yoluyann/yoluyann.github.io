@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- ブラウザのタブに出る名前 -->
+  <title>なまえ のホームページ</title>
+  <!-- 見た目はぜんぶ style.css に書く -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- いちばん上:名前とひとこと -->
+  <header class="hero">
+    <h1>なまえ</h1>
+    <p>ゲームとものづくりが好きです。作ったものを置いていく場所。</p>
+  </header>
+
+  <main>
+    <!-- 自己紹介 -->
+    <section>
+      <h2>じこしょうかい</h2>
+      <p>ここに自己紹介を書く。好きなもの、やっていること、など。</p>
+    </section>
+
+    <!-- 作ったもの:<li> を増やせば項目が増える -->
+    <section>
+      <h2>作ったもの</h2>
+      <ul class="works">
+        <li>
+          <h3>osu!スキン作成ツール</h3>
+          <p>スキン画像のリネームやプレビューを楽にするツール。</p>
+          <a href="https://github.com/">GitHubで見る</a>
+        </li>
+        <li>
+          <h3>次に作るもの</h3>
+          <p>ここをコピーして増やしていく。</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- リンク集 -->
+    <section>
+      <h2>リンク</h2>
+      <ul class="links">
+        <li><a href="https://github.com/">GitHub</a></li>
+        <li><a href="https://osu.ppy.sh/">osu!</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 なまえ</p>
+  </footer>
+
+</body>
+</html>

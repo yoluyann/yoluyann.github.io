@@ -1,0 +1,96 @@
+/* ===== 色:ここを変えるとサイト全体の色が変わる ===== */
+:root {
+  --bg: #eef2f7;      /* 背景 */
+  --text: #1f2a37;    /* 文字 */
+  --sub: #5b6b7d;     /* うすい文字 */
+  --accent: #3a6ea5;  /* リンクや見出しの色 */
+  --line: #c9d3df;    /* 区切り線 */
+}
+
+/* ダークモードのときの色 */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #18202a;
+    --text: #e4eaf1;
+    --sub: #9aa9b9;
+    --accent: #7fb0e3;
+    --line: #2e3a48;
+  }
+}
+
+/* ===== 全体 ===== */
+body {
+  margin: 0 auto;
+  max-width: 40rem;   /* 横幅の上限。大きくすると横に広がる */
+  padding: 2rem 1.25rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, "Hiragino Sans", "Yu Gothic", sans-serif;
+  line-height: 1.8;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* ===== いちばん上 ===== */
+.hero {
+  padding: 3rem 0 2rem;
+  border-bottom: 2px solid var(--line);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 3rem;
+}
+
+.hero p {
+  margin: 0.5rem 0 0;
+  color: var(--sub);
+}
+
+/* ===== 各セクション ===== */
+section {
+  margin-top: 2.5rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+
+/* ===== 作ったもの ===== */
+.works {
+  list-style: none;  /* 先頭の「・」を消す */
+  padding: 0;
+}
+
+.works li {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.works h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.works p {
+  margin: 0.25rem 0;
+  color: var(--sub);
+}
+
+/* ===== リンク:横に並べる ===== */
+.links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+/* ===== いちばん下 ===== */
+footer {
+  margin-top: 4rem;
+  color: var(--sub);
+  font-size: 0.85rem;
+}

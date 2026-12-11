@@ -101,7 +101,7 @@ footer {
 }
 
 /* 切り替え後の色 */
-:root[data-theme="pink"] {
+:root[data-theme="powerpoint"] {
   --bg: #00ff00;
   --text: #000000;
   --sub: #ff0000;
@@ -110,7 +110,7 @@ footer {
 }
 
 /* ボタンを押したあとの見出し */
-:root[data-theme="pink"] .hero h1 {
+:root[data-theme="powerpoint"] .hero h1 {
   background: linear-gradient(90deg, #ff0000, orange, yellow, green, blue, #9900FF);
   -webkit-background-clip: text; /* 背景を文字の形で切り抜く */
   background-clip: text;
@@ -131,6 +131,6 @@ footer {
 }
 
 /* ボタンを押したあとだけ表示 */
-:root[data-theme="pink"] .title-img {
+:root[data-theme="powerpoint"] .title-img {
   display: block;
 }
